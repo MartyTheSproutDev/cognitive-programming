@@ -765,3 +765,7 @@ const updated = KPOperations.applyTransformation(base, {
 console.log('updated:', updated);
 console.log('structure ok?', KPOperations.validateObjectStructure(updated, baseKP)); // true
 console.log('get name:', KPMath.extractKeyPathValue(updated, 'user.profile.name')); // 'Ada'
+
+module.exports = {
+    KPMath, KPOperations
+}

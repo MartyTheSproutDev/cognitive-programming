@@ -19,3 +19,7 @@ export function createID(length = 8, prefix = "T0", bankId = null, useAlphaNumer
     idBank[uniqueID] = true;
     return uniqueID;
 }
+
+module.exports = {
+    createID
+}

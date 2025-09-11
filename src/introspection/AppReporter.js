@@ -1,6 +1,6 @@
-import { createID } from './utilities-idUtils';
-import { validateSchema } from "./utilities-classUtils";
-import {deobfuscate} from "./utilities-objectUtils";
+import { createID } from './utility/idUtils';
+import { validateSchema } from "./utility/classUtils";
+import {deobfuscate} from "./utility/objectUtils";
 
 /**
 

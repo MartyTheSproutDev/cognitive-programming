@@ -68,7 +68,7 @@ class FunctionContext {
             this.tracer_index_keys.parameters = index_keys.parameters
 
 
-            //this.record_parameter_limit = this.parameterSet.length
+
         } else if(index_keys !== undefined) throw new Error( errors.misconfiguredProperty('index_keys') )
 
 
@@ -184,8 +184,7 @@ class FunctionContext {
                     definitionManifest.cacheAvailable = cognitiveState.cacheAvailable
 
                     return definitionManifest
-                    //subject.push({ action: params.action, details: params.details, timestamp: Date.now() });
-                }
+                    }
             }
             ,
             useparameter : {
@@ -214,8 +213,7 @@ class FunctionContext {
                     }
 
 
-                    //subject.push({ action: params.action, details: params.details, timestamp: Date.now() });
-                }
+                    }
             }
             ,
             add : {
@@ -235,8 +233,7 @@ class FunctionContext {
                     const { id, value } = params
                     const record = subjects.proxyUtility.get('record')
                     record.nodes[ id ] = value
-                    //subject.push({ action: params.action, details: params.details, timestamp: Date.now() });
-                }
+                    }
             }
             ,
             use : {
@@ -256,8 +253,7 @@ class FunctionContext {
                     const { id } = params
                     const eP = subjects.proxyUtility.get('engagementParameters')
                     return eP[id]
-                    //subject.push({ action: params.action, details: params.details, timestamp: Date.now() });
-                }
+                    }
             }
             ,
             disengage : {
@@ -387,9 +383,7 @@ class FunctionContext {
                     const cache = subjects.proxyUtility.get('cache')
                     const record = subjects.proxyUtility.get('record')
                     const { value } = params
-                    //const record_id = subjects.proxyUtility.get('recordID')
-                    //const paramKey = cognitiveState.cacheKey || KPMath.generateKeyPath(record.parameters);
-                    // Cache key = ge
+
                     const paramKey = cognitiveState.cacheKey || KPMath.generateSemanticHash(record.parameters);
                     record.cacheKey = paramKey;
                     // Cache object
@@ -397,7 +391,7 @@ class FunctionContext {
                         value: value || record.returnValue,
                         context: record.nodes
                     }
-                    //cache.set(paramKey, record.returnValue);
+
                     cache.set( paramKey, cacheObj )
                     console.log('CACHE -----------------------------------------------')
                     console.log(cacheObj)
@@ -592,4 +586,8 @@ class FunctionContext {
         return FunctionContext.registry.get(fnName)
     }
 
+}
+
+module.exports = {
+    FunctionContext
 }

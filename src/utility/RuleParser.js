@@ -279,6 +279,10 @@ export class RuleParser {
     }
 }
 
+module.exports = {
+    RuleParser
+}
+
 /*
 const ruleset = {
     INFO: { ANY: true },

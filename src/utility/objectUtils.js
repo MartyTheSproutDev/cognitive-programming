@@ -71,3 +71,7 @@ export function deepCopy(obj, onlyKeys = []) {
     }
     return newObj;
 }
+
+module.exports = {
+    deobfuscate,deepCopy,deepCopyJSON,isObject, inverseObject, mergeWithSchema
+}

@@ -1,7 +1,7 @@
 // TransitionEngine.js
 class TransitionEngine {
     constructor(emitter, initialState = {}, opts = {}) {
-        this.emitter = emitter;     // your EventEmitter (on/off/trigger)
+        this.emitter = emitter;     // EventEmitter (on/off/trigger)
         this.state = JSON.parse(JSON.stringify(initialState));
         this.rules = new Map();     // id -> rule
         this.debounceMs = opts.debounceMs || 0;

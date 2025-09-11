@@ -42,7 +42,7 @@
  */
 
 
-export function validateSchema(schemaObj, baseSchema, rules = {}, requiredProps = []) {
+function validateSchema(schemaObj, baseSchema, rules = {}, requiredProps = []) {
     // Use Symbols for validation keys
     const VALID = Symbol('VALID');
     const INVALID = Symbol('INVALID');
@@ -115,4 +115,8 @@ export function validateSchema(schemaObj, baseSchema, rules = {}, requiredProps 
     }
 
     return validationResults;
+}
+
+module.exports = {
+    validateSchema
 }

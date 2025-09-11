@@ -48,8 +48,6 @@ class Watcher {
 
         // Assign the real property body (securely mapped)
 
-        //let attachmentBase = classObj;
-
         if ( prop === undefined ){
             // search for property within base
             // for more explicit mapping of a base class to the some property use 'path' option
