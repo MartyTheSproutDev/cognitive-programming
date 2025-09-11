@@ -1,4 +1,4 @@
-"...Often to understand something you have to work it out yourself no because one else has done it" -David Blackwell
+"...Often to understand something you have to work it out yourself because no one else has done it" -David Blackwell
 
 [ f(x) ]
 
